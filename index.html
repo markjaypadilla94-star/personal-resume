@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mark Jay Padilla &mdash; Personal Resume</title>
+  <meta name="description" content="Personal resume website of Juan Dela Cruz." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a href="#top" class="nav-brand">MJP</a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#about" class="tab">About</a>
+        <a href="#education" class="tab">Education</a>
+        <a href="#skills" class="tab">Skills</a>
+        <a href="#hobbies" class="tab">Hobbies</a>
+        <a href="#goals" class="tab">Goals</a>
+        <a href="#contact" class="tab tab-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="hero-card">
+      <div class="hero-photo">
+        <span>MJP</span>
+      </div>
+
+      <div class="hero-text">
+        <p class="eyebrow">Personal Resume</p>
+        <h1>Mark Jay Padilla</h1>
+        <p class="signature">Mark Jay Padilla</p>
+        <p class="role">BSIT Student</p>
+        <p class="intro">
+          Hi, I'm Mark Jay I'm a third-year Information Technology student who enjoys building
+          things for the web and solving problems with code. This site is a short introduction
+          to who I am, what I've learned so far, and where I'm headed.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Get in touch</a>
+          <a href="#education" class="btn btn-outline">See my background</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="section-inner">
+      <p class="section-index">01</p>
+      <h2>About Me</h2>
+      <p class="section-lead">
+        A little bit about who I am outside of grades and deadlines.
+      </p>
+      <p>
+        I'm a curious, detail-oriented student who likes turning ideas into working projects.
+        I enjoy the process of learning something new, breaking it, and figuring out how to fix
+        it &mdash; whether that's a line of code, a design layout, or a group project plan. Outside
+        of academics, I try to stay organized, keep learning independently, and work well with
+        others on shared goals.
+      </p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="education">
+    <div class="section-inner">
+      <p class="section-index">02</p>
+      <h2>Educational Background</h2>
+      <p class="section-lead">My academic journey so far, from most recent to earliest.</p>
+
+      <ol class="timeline">
+        <li class="timeline-item">
+          <div class="timeline-marker">1</div>
+          <div class="timeline-content">
+            <h3>Bachelor of Science in Information Technology</h3>
+            <p class="timeline-meta">Mabalacat City College &middot; 2024 &ndash; Present</p>
+            <p>Currently a 3rd year student, Section BSIT&nbsp;3A. Focused on web development,
+              databases, and software fundamentals.</p>
+          </div>
+        </li>
+
+        <li class="timeline-item">
+          <div class="timeline-marker">2</div>
+          <div class="timeline-content">
+            <h3>Senior High School &mdash; GAS Strand</h3>
+            <p class="timeline-meta">Sapang Biabas Senior High School &middot; 2022 &ndash; 2024</p>
+            <p>Completed the General Academic Strand track, with an introduction to diverse 
+              academic disciplines, elective exploration, and career path determination..</p>
+          </div>
+        </li>
+
+        <li class="timeline-item">
+          <div class="timeline-marker">3</div>
+          <div class="timeline-content">
+            <h3>Junior High School</h3>
+            <p class="timeline-meta">Mawaque High School &middot; 2018 &ndash; 2022</p>
+            <p>Graduated with honors; developed an early interest in computers and technology.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="skills">
+    <div class="section-inner">
+      <p class="section-index">03</p>
+      <h2>Skills</h2>
+      <p class="section-lead">Tools and abilities I've picked up and am still building on.</p>
+
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3>Technical</h3>
+          <ul class="tag-list">
+            <li>HTML &amp; CSS</li>
+            <li>JavaScript</li>
+            <li>Git &amp; GitHub</li>
+            <li>MS Office</li>
+            <li>Basic SQL</li>
+          </ul>
+        </div>
+
+        <div class="skill-group">
+          <h3>Soft Skills</h3>
+          <ul class="tag-list">
+            <li>Communication</li>
+            <li>Teamwork</li>
+            <li>Time Management</li>
+            <li>Problem Solving</li>
+            <li>Adaptability</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="hobbies">
+    <div class="section-inner">
+      <p class="section-index">04</p>
+      <h2>Hobbies &amp; Interests</h2>
+      <p class="section-lead">What I like to do when I'm away from the keyboard (and sometimes not).</p>
+
+      <div class="hobby-grid">
+        <div class="hobby-card">
+          <span class="hobby-icon" aria-hidden="true">&#128218;</span>
+          <h3>Reading</h3>
+          <p>Tech blogs, sci-fi novels, and the occasional comic.</p>
+        </div>
+        <div class="hobby-card">
+          <span class="hobby-icon" aria-hidden="true">&#127918;</span>
+          <h3>Gaming</h3>
+          <p>Strategy, Combat games and puzzle games with friends on weekends or free time.</p>
+        </div>
+        <div class="hobby-card">
+          <span class="hobby-icon" aria-hidden="true">&#127925;</span>
+          <h3>Music</h3>
+          <p>Learning guitar chords and building playlists for studying.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="section" id="goals">
+    <div class="section-inner">
+      <p class="section-index">05</p>
+      <h2>Career Goals</h2>
+      <p class="section-lead">Where I'd like this path to take me.</p>
+      <blockquote class="goals-quote">
+        A motivated and hardworking Information Technology student seeking opportunities to develop
+        my technical skills, gain practical experience and contribute positively to an organization.
+      </blockquote>
+    </div>
+  </section>
+
+  <footer class="section contact" id="contact">
+    <div class="section-inner">
+      <p class="section-index">06</p>
+      <h2>Contact</h2>
+      <p class="section-lead">Feel free to reach out &mdash; I'd love to connect.</p>
+
+      <div class="contact-list">
+        <a href="mailto:markjaypadilla94@gmail.com" class="contact-item">
+          <span class="contact-label">Email</span>
+          <span class="contact-value">markjaygmail</span>
+        </a>
+        <a href="Contact" target="_blank" rel="noopener" class="contact-item">
+            <span class="contact-label">Contact Number</span>
+            <span class="contact-value">09876543210</span>
+          </a>
+        <a href="https://github.com/markjaypadilla94-star" target="_blank" rel="noopener" class="contact-item">
+          <span class="contact-label">GitHub</span>
+          <span class="contact-value">github.com/username</span>
+        </a>
+        <a href="https://www.facebook.com/markjaypadilla11" target="_blank" rel="noopener" class="contact-item">
+          <span class="contact-label">Facebook</span>
+          <span class="contact-value">facebook.com/username</span>
+        </a>
+      </div>
+
+      <p class="footer-note">&copy; 2026 Mark Jay Padilla. Built with HTML &amp; CSS.</p>
+    </div>
+  </footer>
+
+  <script>
+
+    const navToggle = document.getElementById('navToggle');
+    const navLinks = document.getElementById('navLinks');
+    navToggle.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('is-open');
+      navToggle.setAttribute('aria-expanded', isOpen);
+    });
+ 
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('is-open');
+        navToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+  </script>
+
+</body>
+</html>
