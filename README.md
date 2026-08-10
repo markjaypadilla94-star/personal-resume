@@ -40,8 +40,6 @@ personal-website/
 ├── index.html
 ├── style.css
 ├── README.md
-├── images/     (optional: add a profile photo here, e.g. images/profile.jpg)
-└── assets/     (optional: extra assets such as a downloadable resume PDF)
 ```
 
 ## Personalizing This Template
